@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000">
+  <title>Trust Loop</title>
+  <desc>Dashed circular loop with directional arrows.</desc>
+
+  <!-- Ring (50% opacity) -->
+  <circle
+    cx="500"
+    cy="500"
+    r="360"
+    fill="none"
+    stroke="currentColor"
+    stroke-width="22"
+    stroke-dasharray="40 34"
+    stroke-linecap="butt"
+    opacity="0.5"
+  />
+
+  <!-- Arrowheads outside the ring (50% opacity, smaller, further out) -->
+  <g fill="currentColor" opacity="0.5">
+    <!-- Top arrow (points right, outside) -->
+    <polygon points="500,50 500,85 525,67" />
+
+    <!-- Right arrow (points down, outside) -->
+    <polygon points="950,500 915,500 932,525" />
+
+    <!-- Bottom arrow (points left, outside) -->
+    <polygon points="500,950 500,915 475,932" />
+
+    <!-- Left arrow (points up, outside) -->
+    <polygon points="50,500 85,500 67,475" />
+  </g>
+</svg>
